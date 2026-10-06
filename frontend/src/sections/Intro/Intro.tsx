@@ -22,7 +22,7 @@ function Intro() {
       </div>
 
       <div className="intro__visual">
-        <img src="/images/P.png" alt="" />
+        <img src="/images/P-Halloween.png" alt="" />
       </div>
     </section>
   );

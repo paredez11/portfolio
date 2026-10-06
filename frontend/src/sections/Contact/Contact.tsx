@@ -7,7 +7,7 @@ function Contact() {
     <section id="contact" className="contact">
       <div className="contact__content">
         <div className="contact__wordmark">
-          <img src="/images/Paredez2.png" alt="Paredez" />
+          <img src="/images/ParedezHalloween.png" alt="Paredez" />
         </div>
 
         <div className="contact__info">

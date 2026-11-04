@@ -6,7 +6,7 @@ const NavBar = () => {
       <a className="navbar__brand" href="#intro" aria-label="Paredez home">
         <img
           className="navbar__wordmark"
-          src="images/ParedezHalloween.png"
+          src="images/Paredez11.png"
           alt="Paredez"
         />
       </a>

@@ -27,7 +27,7 @@ export const projects: Project[] = [
     outcome:
       "Surface Clean now has a purpose-built platform that supports its business while making equipment selection simpler and more approachable for its customers.",
     liveUrl: "https://surfacecleanmachines.com",
-    repoUrl: "https://github.com/paredez11/surfaceClean",
+    repoUrl: "https://github.com/Paredez12/surfaceClean",
     logo: "/images/SCLogo.png",
   },
 
